@@ -46,6 +46,10 @@ data has not been obtained.
 
 - [performance-testing-k6](https://github.com/yazanus94-dot/performance-testing-k6) — k6-based performance testing project covering load, stress, spike, and soak scenarios with custom metrics and thresholds.
 
+## Mobile Test Automation
+
+- [MobileAutomationFramework](https://github.com/yazanus94-dot/MobileAutomationFramework) — Appium-based mobile test automation framework in Python with Pytest, Page Object Model, HTML/Allure reporting, screenshot capture on failure, data-driven Excel inputs, and Jenkins integration.
+
 ## Additional focus
 
 AI evaluation and QA work: [AI-Testing-QA](https://github.com/yazanus94-dot/AI-Testing-QA),
