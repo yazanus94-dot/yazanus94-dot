@@ -50,6 +50,10 @@ data has not been obtained.
 
 - [MobileAutomationFramework](https://github.com/yazanus94-dot/MobileAutomationFramework) — Appium-based mobile test automation framework in Python with Pytest, Page Object Model, HTML/Allure reporting, screenshot capture on failure, data-driven Excel inputs, and Jenkins integration.
 
+## Mobile Automation & Testing
+
+- [Mobilewright](https://github.com/yazanus94-dot/mobilewright) — Mobile automation and testing framework for iOS and Android, inspired by Playwright, with CLI, MCP, and cloud device provider support.
+
 ## Additional focus
 
 AI evaluation and QA work: [AI-Testing-QA](https://github.com/yazanus94-dot/AI-Testing-QA),
