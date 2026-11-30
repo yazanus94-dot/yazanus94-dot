@@ -42,6 +42,10 @@ data has not been obtained.
 - **Status:** ✅ synthetic end-to-end demo complete; ⏳ real ICBHI validation pending licensed data.
 - **Docs:** [methodology](https://github.com/yazanus94-dot/RespiraQA/blob/main/docs/methodology.md) · [real-data workflow (not executed)](https://github.com/yazanus94-dot/RespiraQA/blob/main/docs/REAL_DATA_VALIDATION.md)
 
+## Performance & Load Testing
+
+- [performance-testing-k6](https://github.com/yazanus94-dot/performance-testing-k6) — k6-based performance testing project covering load, stress, spike, and soak scenarios with custom metrics and thresholds.
+
 ## Additional focus
 
 AI evaluation and QA work: [AI-Testing-QA](https://github.com/yazanus94-dot/AI-Testing-QA),
