@@ -61,6 +61,10 @@ AI evaluation and QA work: [AI-Testing-QA](https://github.com/yazanus94-dot/AI-T
 [RLHF-Preference-Data-QA](https://github.com/yazanus94-dot/RLHF-Preference-Data-QA) and
 [QA-Software-Testing-Projects](https://github.com/yazanus94-dot/QA-Software-Testing-Projects).
 
+## AI Testing & Agentic QA
+
+- **[agentic-qa-platform](https://github.com/yazanus94-dot/agentic-qa-platform)** — **Agentic QA Platform — Attributed upstream fork and independent QA engineering exploration.** Jira-to-Playwright test generation using Gemini, LangGraph, Pydantic, human approval gates, and pytest. Fork of [nirmalprojects1988/agentic-qa-platform](https://github.com/nirmalprojects1988/agentic-qa-platform) with original author attribution preserved.
+
 ## Education
 
 - Master's studies in Information Technology — Arizona State University (ASU Online).
