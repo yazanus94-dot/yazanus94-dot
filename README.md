@@ -14,12 +14,12 @@ data has not been obtained.
 
 ## Featured repositories
 
-### [Physiologically-Modeled-Synthetic-Signals-BME-](https://github.com/yazanus94-dot/Physiologically-Modeled-Synthetic-Signals-BME-)
+### [physiologically-modeled-synthetic-signals-bme](https://github.com/yazanus94-dot/physiologically-modeled-synthetic-signals-bme)
 - **Purpose:** R-peak detection and AAMI ECG arrhythmia classification on synthetic and MIT-BIH data; ECG denoising benchmark.
 - **Signals/methods:** ECG; zero-phase SOS band-pass, AAMI mapping, patient-disjoint DS1/DS2 splits, grouped CV.
 - **Evidence:** 285 tests pass; CI green. Four scientific-regression tests cover the R-amplitude, record-metadata, annotation-filtering and FP-counting corrections.
 - **Status:** ✅ synthetic complete; ⚠️ real MIT-BIH metrics are marked **stale** pending regeneration with licensed data.
-- **Docs:** [results status](https://github.com/yazanus94-dot/Physiologically-Modeled-Synthetic-Signals-BME-/blob/main/project-1-ecg-arrhythmia/RESULTS_STATUS.md) · [denoising task](https://github.com/yazanus94-dot/Physiologically-Modeled-Synthetic-Signals-BME-/blob/main/benchmark-tasks/mitbih_nstdb_denoising_benchmark/TASK.md)
+- **Docs:** [results status](https://github.com/yazanus94-dot/physiologically-modeled-synthetic-signals-bme/blob/main/project-1-ecg-arrhythmia/RESULTS_STATUS.md) · [denoising task](https://github.com/yazanus94-dot/physiologically-modeled-synthetic-signals-bme/blob/main/benchmark-tasks/mitbih_nstdb_denoising_benchmark/TASK.md)
 
 ### [ecg-physionet-robustness-benchmark](https://github.com/yazanus94-dot/ecg-physionet-robustness-benchmark)
 - **Purpose:** Patient-independent ECG arrhythmia classification with noise robustness and two graded benchmark tasks.
