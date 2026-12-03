@@ -1,75 +1,159 @@
-<img width="1906" height="1338" alt="image" src="https://github.com/user-attachments/assets/671c0487-b047-410c-8340-0777197155f5" />
+<img src="https://github.com/user-attachments/assets/671c0487-b047-410c-8340-0777197155f5" width="320" alt="Yazan Aljabari portfolio banner" />
 
-# Yazan Aljabari 👋
+# Yazan Aljabari
 
-**Biomedical Signal Processing | Scientific Machine Learning | PhysioNet-Style Benchmarking | AI Evaluation | Software Quality Assurance**
+**QA Automation Engineer | AI Agent & LLM Evaluation | Biomedical Engineer**
 
-[LinkedIn](https://www.linkedin.com/in/yazan-aljabari-878202139/) · [GitHub](https://github.com/yazanus94-dot)
+[LinkedIn](https://www.linkedin.com/in/yazan-aljabari-878202139/) ·
+[GitHub](https://github.com/yazanus94-dot)
 
-I build reproducible biomedical signal-processing and ML evaluation projects with an emphasis on
-patient-independent validation, scientific correctness and trustworthy evidence. I have **not**
-participated in an official PhysioNet Challenge. Synthetic experiments are labelled as such and
-are never presented as clinical validation; real-data validation remains pending where licensed
-data has not been obtained.
+## About Me
 
-## Featured repositories
+I develop software quality and AI evaluation projects covering web, API,
+mobile, performance, and agentic applications. My work demonstrates automation
+engineering, test reliability, and reproducible AI evaluation.
 
-### [physiologically-modeled-synthetic-signals-bme](https://github.com/yazanus94-dot/physiologically-modeled-synthetic-signals-bme)
-- **Purpose:** R-peak detection and AAMI ECG arrhythmia classification on synthetic and MIT-BIH data; ECG denoising benchmark.
-- **Signals/methods:** ECG; zero-phase SOS band-pass, AAMI mapping, patient-disjoint DS1/DS2 splits, grouped CV.
-- **Evidence:** 285 tests pass; CI green. Four scientific-regression tests cover the R-amplitude, record-metadata, annotation-filtering and FP-counting corrections.
-- **Status:** ✅ synthetic complete; ⚠️ real MIT-BIH metrics are marked **stale** pending regeneration with licensed data.
-- **Docs:** [results status](https://github.com/yazanus94-dot/physiologically-modeled-synthetic-signals-bme/blob/main/project-1-ecg-arrhythmia/RESULTS_STATUS.md) · [denoising task](https://github.com/yazanus94-dot/physiologically-modeled-synthetic-signals-bme/blob/main/benchmark-tasks/mitbih_nstdb_denoising_benchmark/TASK.md)
+My biomedical engineering background supports additional research projects in
+ECG, respiratory signals, and scientific machine learning. Synthetic and
+benchmark results are labelled as such and are not presented as clinical
+validation. I have **not** participated in an official PhysioNet Challenge.
+
+## QA Automation Engineering
+
+### [QA-Software-Testing-Projects](https://github.com/yazanus94-dot/QA-Software-Testing-Projects)
+
+A multi-discipline QA portfolio covering five areas:
+
+- **Web E2E:** Playwright with the Page Object Model, accessibility checks, and
+  visual regression.
+- **API and data integrity:** Postman/Newman collections plus API-to-database
+  consistency checks.
+- **Mobile:** Appium Android tests on an emulator.
+- **Performance:** k6 scenarios with pytest SLO budget gates.
+- **AI/LLM quality:** offline quality and safety tests, Promptfoo evaluations,
+  and red-team cases.
+
+The repository is CI-backed; the latest recorded workflow run succeeded.
+
+## AI Agent Testing and LLM Evaluation
+
+### [agent-eval-benchmarking-framework](https://github.com/yazanus94-dot/agent-eval-benchmarking-framework)
+
+A portfolio adaptation of the Apache-2.0
+[`harness/harness-evals`](https://github.com/harness/harness-evals) framework.
+The core evaluation engine is upstream work by Harness AI and contributors;
+the repository adds deterministic QA fixtures, documentation, and provenance
+notes. It is **not** presented as independently created.
+
+- Deterministic fixtures for task completion, tool selection and arguments,
+  prompt-injection safety labels, and regression baselines.
+- Out-of-fold dataset evaluation, baseline comparison, and CI-friendly
+  pass/fail thresholds.
+- YAML/CLI runner and Python API, with explicit upstream attribution in the
+  repository's `UPSTREAM.md`.
+
+The latest recorded CI run on the active feature branch succeeded.
+
+## Performance and Mobile Testing
+
+These are upstream forks used for study and comparison. No independent changes
+are claimed unless noted.
+
+- [performance-testing-k6](https://github.com/yazanus94-dot/performance-testing-k6)
+  — k6 load, stress, spike, and soak scenarios with thresholds and custom
+  metrics. Fork of
+  [David101111101/performance-testing-k6](https://github.com/David101111101/performance-testing-k6).
+- [MobileAutomationFramework](https://github.com/yazanus94-dot/MobileAutomationFramework)
+  — Appium/Pytest mobile framework with the Page Object Model, reporting, and
+  data-driven inputs. Fork of
+  [rfnshare/MobileAutomationFramework](https://github.com/rfnshare/MobileAutomationFramework).
+- [mobilewright](https://github.com/yazanus94-dot/mobilewright) — mobile
+  automation framework for iOS and Android. Fork of
+  [mobile-next/mobilewright](https://github.com/mobile-next/mobilewright).
+
+## Biomedical Engineering and Scientific ML
 
 ### [ecg-physionet-robustness-benchmark](https://github.com/yazanus94-dot/ecg-physionet-robustness-benchmark)
-- **Purpose:** Patient-independent ECG arrhythmia classification with noise robustness and two graded benchmark tasks.
-- **Signals/methods:** MIT-BIH beats + NSTDB noise, 0.5–40 Hz filtering, 5-fold grouped CV, OOF metrics, fold-local feature selection.
-- **Evidence:** 145 core tests + 22 + 23 task tests pass; CI green. Graders independently verify OOF predictions and accept alternative valid methods; adversarial candidates are rejected.
-- **Status:** ✅ benchmark tasks and configuration repair complete; ⚠️ model selection, NSTDB noise choice and CIs documented as open scientific decisions.
-- **Docs:** [technical report](https://github.com/yazanus94-dot/ecg-physionet-robustness-benchmark/blob/master/reports/TECHNICAL_REPORT.md) · [scientific decisions](https://github.com/yazanus94-dot/ecg-physionet-robustness-benchmark/blob/master/reports/SCIENTIFIC_DECISIONS.md)
+
+Patient-independent ECG arrhythmia classification with noise-robustness
+benchmarking.
+
+- MIT-BIH beats plus NSTDB noise, 0.5–40 Hz filtering, grouped cross-validation,
+  and out-of-fold metrics.
+- Two graded benchmark tasks with independent graders and adversarial-candidate
+  rejection.
+- Open scientific decisions (model selection, noise choice, confidence
+  intervals) are documented rather than hidden.
+
+### [physiologically-modeled-synthetic-signals-bme](https://github.com/yazanus94-dot/physiologically-modeled-synthetic-signals-bme)
+
+Python work on synthetic ECG/PPG signals, arrhythmia classification, denoising,
+and HRV analysis.
+
+- Synthetic signal generation and R-peak detection, with patient-disjoint
+  evaluation where real data is used.
+- Real MIT-BIH metrics are marked **stale** pending regeneration with licensed
+  data; synthetic results are not clinical evidence.
 
 ### [SleepPSG-CI](https://github.com/yazanus94-dot/SleepPSG-CI)
-- **Purpose:** Independent multimodal PSG cognitive-impairment benchmark with authorized-data safeguards.
-- **Signals/methods:** EEG/ECG/EOG/EMG/RESP/SpO₂, 30 s epochs, unit-aware features, leave-one-site-out validation, age-conditioned I' metric, patient-cluster bootstrap.
-- **Evidence:** 199 tests pass; CI green. Scoreability and cross-site schema fixes plus fold-local missing-column handling verified.
-- **Status:** ✅ synthetic benchmark and safeguards complete; ⏳ real EDF validation pending authorized data.
-- **Docs:** [benchmark task](https://github.com/yazanus94-dot/SleepPSG-CI/blob/main/benchmark/TASK.md) · [scientific audit](https://github.com/yazanus94-dot/SleepPSG-CI/blob/main/docs/SCIENTIFIC_AUDIT.md)
+
+A multimodal PSG cognitive-impairment benchmark with explicit data safeguards.
+
+- EEG/ECG/EOG/EMG/respiratory/SpO₂ features over 30 s epochs.
+- Leave-one-site-out validation, an age-conditioned metric, and
+  patient-cluster bootstrap.
+- Synthetic benchmark and safeguards are complete; real EDF validation remains
+  pending authorized data.
 
 ### [RespiraQA](https://github.com/yazanus94-dot/RespiraQA)
-- **Purpose:** Respiratory-sound classification and AI QA with explicit, validated dataset provenance.
-- **Signals/methods:** Lung sounds, acoustic features, patient-level grouped splits, imbalance-aware baselines, robustness probes.
-- **Evidence:** 69 tests pass; CI green. Synthetic reports carry an explicit `SYNTHETIC DEMO — not clinical validation` provenance banner.
-- **Status:** ✅ synthetic end-to-end demo complete; ⏳ real ICBHI validation pending licensed data.
-- **Docs:** [methodology](https://github.com/yazanus94-dot/RespiraQA/blob/main/docs/methodology.md) · [real-data workflow (not executed)](https://github.com/yazanus94-dot/RespiraQA/blob/main/docs/REAL_DATA_VALIDATION.md)
 
-## Performance & Load Testing
+Respiratory-sound classification with explicit dataset provenance and AI QA.
 
-- [performance-testing-k6](https://github.com/yazanus94-dot/performance-testing-k6) — k6-based performance testing project covering load, stress, spike, and soak scenarios with custom metrics and thresholds.
+- Acoustic features, patient-level grouped splits, imbalance-aware baselines,
+  and robustness probes.
+- Synthetic reports carry a clear
+  `SYNTHETIC DEMO — not clinical validation` banner.
+- Real ICBHI validation remains pending licensed data.
 
-## Mobile Test Automation
+## Upstream Projects and Forks
 
-- [MobileAutomationFramework](https://github.com/yazanus94-dot/MobileAutomationFramework) — Appium-based mobile test automation framework in Python with Pytest, Page Object Model, HTML/Allure reporting, screenshot capture on failure, data-driven Excel inputs, and Jenkins integration.
+These repositories are upstream work or forks. They are grouped separately so
+that original projects above are not confused with third-party code.
 
-## Mobile Automation & Testing
-
-- [Mobilewright](https://github.com/yazanus94-dot/mobilewright) — Mobile automation and testing framework for iOS and Android, inspired by Playwright, with CLI, MCP, and cloud device provider support.
-
-## Additional focus
-
-AI evaluation and QA work: [AI-Testing-QA](https://github.com/yazanus94-dot/AI-Testing-QA),
-[LLM_Data-Annotation_Projects](https://github.com/yazanus94-dot/LLM_Data-Annotation_Projects),
-[RLHF-Preference-Data-QA](https://github.com/yazanus94-dot/RLHF-Preference-Data-QA) and
-[QA-Software-Testing-Projects](https://github.com/yazanus94-dot/QA-Software-Testing-Projects).
-
-## AI Testing & Agentic QA
-
-- **[agentic-qa-platform](https://github.com/yazanus94-dot/agentic-qa-platform)** — **Agentic QA Platform — Attributed upstream fork and independent QA engineering exploration.** Jira-to-Playwright test generation using Gemini, LangGraph, Pydantic, human approval gates, and pytest. Fork of [nirmalprojects1988/agentic-qa-platform](https://github.com/nirmalprojects1988/agentic-qa-platform) with original author attribution preserved.
+- [deepeval](https://github.com/yazanus94-dot/deepeval) — fork of
+  [confident-ai/deepeval](https://github.com/confident-ai/deepeval); no
+  independent changes claimed.
+- [rag-benchmarking](https://github.com/yazanus94-dot/rag-benchmarking) — fork
+  of [aiexponent/rag-benchmarking](https://github.com/aiexponent/rag-benchmarking);
+  this fork adds documentation/fork notes only.
+- [agentic-qa-platform](https://github.com/yazanus94-dot/agentic-qa-platform) —
+  fork of
+  [nirmalprojects1988/agentic-qa-platform](https://github.com/nirmalprojects1988/agentic-qa-platform);
+  no independent changes claimed.
 
 ## Education
 
-- Master's studies in Information Technology — Arizona State University (ASU Online).
-- B.Sc. Biomedical Engineering — Jordan University of Science and Technology, 2018.
+- **Master's studies in Information Technology** — Arizona State University
+  (ASU Online), ongoing.
+- **B.Sc. Biomedical Engineering** — Jordan University of Science and
+  Technology, 2018.
 
-## Languages
+## Technical Skills
 
-Arabic — Native · English — Professional working proficiency · German — Basic knowledge
+- **Test automation:** Playwright, Cypress, Selenium, Appium, TestNG, Pytest,
+  Postman/Newman.
+- **Performance:** k6, load/stress/soak modelling, SLO thresholds.
+- **AI evaluation:** LLM-as-judge metrics, deterministic fixtures, baseline
+  regression, prompt-injection safety checks, Ollama-based local agents.
+- **Languages and data:** Python, TypeScript/JavaScript, Java, SQL, Pandas,
+  NumPy, scikit-learn.
+- **Engineering:** Git, GitHub Actions, Docker basics, reproducible test
+  reporting.
+
+## Contact and Professional Links
+
+- LinkedIn: [yazan-aljabari-878202139](https://www.linkedin.com/in/yazan-aljabari-878202139/)
+- GitHub: [@yazanus94-dot](https://github.com/yazanus94-dot)
+
+For project-specific questions, please open an issue on the relevant
+repository.
