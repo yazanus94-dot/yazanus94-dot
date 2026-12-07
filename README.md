@@ -2,61 +2,29 @@
 
 # Yazan Aljabari 👋
 
-**QA Automation Engineer | AI Agent & LLM Evaluation | API, Web & Mobile Testing | Biomedical Engineering**
+**Biomedical Signal Processing Engineer | ECG, PPG, EMG & Physiological AI Benchmark Design**
 
 [LinkedIn](https://www.linkedin.com/in/yazan-aljabari-878202139/) · [GitHub](https://github.com/yazanus94-dot)
 
-I work across **software quality assurance and test automation**, **AI agent testing and LLM
-evaluation**, **API / web / mobile automation**, **performance and reliability testing**, and
-**biomedical engineering with physiological signal processing**. My projects pair reproducible
-test harnesses and real CI evidence with honest, clearly-labelled limits: synthetic experiments
-are marked as synthetic and are never presented as clinical validation, and mock-API tests never
-claim real provider execution. I have **not** participated in an official PhysioNet Challenge.
+I design reproducible physiological signal-processing benchmarks and deterministic evaluators for ECG, PPG, EMG, and respiratory signals. My work pairs real CI evidence with honest, clearly-labelled limits: synthetic experiments are marked synthetic and are never presented as clinical validation, and real-data results are reported only where licensed data was actually used. I have **not** participated in an official PhysioNet Challenge.
 
 ## Featured Projects
 
-### 1. [live-ai-agent-testing-framework](https://github.com/yazanus94-dot/live-ai-agent-testing-framework)
-Live AI-agent testing framework that executes and evaluates agents for functional correctness, safety, reliability, and regression reporting, with a self-contained QA dashboard.
-- **Stack:** Python, FastAPI, pytest, LLM/provider APIs, GitHub Actions
-- **Status:** active development; execution/tool-calling hardening is in PR #1 (open, not merged)
-- **Evidence:** CI green on Python 3.10 / 3.11 / 3.12; PR #1 reports 35 passing tests (~68% coverage)
-- **Demo / docs:** [live dashboard](https://live-ai-agent-testing-framework.vercel.app) · [repository](https://github.com/yazanus94-dot/live-ai-agent-testing-framework)
+### 1. [ecg-physionet-robustness-benchmark](https://github.com/yazanus94-dot/ecg-physionet-robustness-benchmark)
+ECG-ROBUST: patient-independent ECG arrhythmia classification and noise-robustness benchmark built on PhysioNet MIT-BIH/NSTDB recordings. AAMI-categorized heartbeat classification with patient-independent 5-fold CV, noise-robustness sweeps, and two graded benchmark tasks.
+- **Stack:** Python, NumPy/SciPy, pandas, scikit-learn, wfdb, pytest, GitHub Actions
+- **Status:** complete; CI green; v1.0.0 release
+- **Evidence:** measured results in `reports/results/`; all task graders PASS
 
-### 2. [agent-eval-benchmarking-framework](https://github.com/yazanus94-dot/agent-eval-benchmarking-framework)
-Portfolio adaptation of Harness AI's [`harness/harness-evals`](https://github.com/harness/harness-evals) AI evaluation framework (Python package `harness-evals`). The upstream project provides the evaluation engine, metric interfaces, and core data model; this repository adds deterministic QA benchmark fixtures, tests, documentation, and provenance improvements.
-- **Stack:** Python, pytest, Poetry, LLM-judge providers, Langfuse/OTLP, GitHub Actions
-- **Status:** active; benchmark suite in PR #1 and provenance/metadata in PR #2 (both open, not merged; PR #2 builds on PR #1's branch)
-- **Evidence:** CI green on Python 3.10 / 3.11 / 3.12; PR #1 CI reports **4,365 passed / 4 skipped** (run `47522205534`)
-- **Provenance:** [UPSTREAM.md (PR #2 branch)](https://github.com/yazanus94-dot/agent-eval-benchmarking-framework/blob/chore/professional-portfolio-improvements/UPSTREAM.md) · [upstream `harness/harness-evals`](https://github.com/harness/harness-evals) · [repository README](https://github.com/yazanus94-dot/agent-eval-benchmarking-framework#readme)
-
-### 3. [QA-Software-Testing-Projects](https://github.com/yazanus94-dot/QA-Software-Testing-Projects)
-Five QA disciplines in one portfolio: Playwright E2E (POM, accessibility, visual), Postman/Newman + API-to-DB integrity, Appium Android on emulator, k6 + pytest SLO budget gates, and AI/LLM quality & safety.
-- **Stack:** Python, Playwright, Postman/Newman, Appium, k6, pytest, Promptfoo, GitHub Actions
-- **Status:** complete portfolio
-- **Evidence:** `qa-tests` workflow green on `main`; offline AI/LLM suite documented at 46 tests
-- **Docs:** [repository README](https://github.com/yazanus94-dot/QA-Software-Testing-Projects#readme)
-
-### 4. [python-playwright-ui-automation](https://github.com/yazanus94-dot/python-playwright-ui-automation)
-Python Playwright UI automation framework using pytest and the Page Object Model, with Allure reporting, cross-browser testing, Docker, and GitHub Actions.
-- **Stack:** Python, Playwright, pytest, Allure, Docker, GitHub Actions
-- **Status:** complete framework
-- **Evidence:** `Playwright UI Tests` workflow green on `main`
-- **Docs:** [repository README](https://github.com/yazanus94-dot/python-playwright-ui-automation#readme)
-
-### 5. [python-api-test-automation-framework](https://github.com/yazanus94-dot/python-api-test-automation-framework)
-Professional Python API automation framework exercising a FastAPI service with pytest and Requests, JWT authentication, SQLite, contract testing, and CI/CD.
-- **Stack:** Python, FastAPI, pytest, Requests, JWT, SQLite, Docker, GitHub Actions
-- **Status:** complete framework
-- **Evidence:** `API Automation CI` workflow green on `main`
-- **Docs:** [repository README](https://github.com/yazanus94-dot/python-api-test-automation-framework#readme)
-
-### 6. [physiologically-modeled-synthetic-signals-bme](https://github.com/yazanus94-dot/physiologically-modeled-synthetic-signals-bme)
-Synthetic ECG/PPG signal portfolio: R-peak detection, AAMI arrhythmia classification, ECG denoising, and HRV analysis with patient-independent validation.
+### 2. [Physionet-ECG-AF-Classifier](https://github.com/yazanus94-dot/Physionet-ECG-AF-Classifier)
+ECG atrial-fibrillation classifier pipeline following the PhysioNet/CinC Challenge 2017 task. Signal preprocessing, R-peak detection, HRV/spectral features, and class-balanced Random Forest evaluation. Synthetic demo data honestly disclosed; real-data loader provided for licensed PhysioNet recordings.
 - **Stack:** Python, NumPy/SciPy, scikit-learn, pytest, GitHub Actions
-- **Status:** synthetic pipelines complete; real MIT-BIH metrics marked **stale** pending regeneration with licensed data
-- **Evidence:** 285 tests pass; CI green on `main` (per repository docs)
-- **Docs:** [results status](https://github.com/yazanus94-dot/physiologically-modeled-synthetic-signals-bme/blob/main/project-1-ecg-arrhythmia/RESULTS_STATUS.md) · [denoising task](https://github.com/yazanus94-dot/physiologically-modeled-synthetic-signals-bme/blob/main/benchmark-tasks/mitbih_nstdb_denoising_benchmark/TASK.md)
-- **Note:** synthetic and MIT-BIH experiments only; **no clinical validation**.
+- **Status:** complete; CI green; synthetic demo verified offline
+
+### 3. [RespiraQA](https://github.com/yazanus94-dot/RespiraQA)
+Respiratory sound classification and AI quality assurance pipeline. Validated audio preprocessing, annotated respiratory-cycle extraction, feature extraction, patient-independent splits, and robustness testing on committed synthetic fixtures.
+- **Stack:** Python, NumPy/SciPy, librosa, SoundFile, scikit-learn, pytest, GitHub Actions
+- **Status:** complete; CI green on Python 3.12; synthetic fixtures only
 
 ## Additional QA & AI Engineering Projects
 
@@ -85,6 +53,8 @@ Synthetic ECG/PPG signal portfolio: R-peak detection, AAMI arrhythmia classifica
 
 ## Technical Skills
 
+- **Biomedical signal processing:** ECG, PPG, EMG, respiratory sounds, filtering, denoising, artifact handling, signal-quality assessment, synthetic signal generation, ground-truth annotation
+- **Benchmark development:** task authoring, reference solutions, deterministic scoring, automated grading, reproducible testing, pytest
 - **QA automation and testing:** pytest, Playwright, Selenium, Appium, Cypress, TestNG, Page Object Model, Allure, GitHub Actions
 - **API and web testing:** FastAPI, Requests, Postman/Newman, contract testing, JWT authentication, SQLite, Playwright
 - **Mobile and performance testing:** Appium, k6, Apache JMeter, mobilewright
@@ -93,8 +63,7 @@ Synthetic ECG/PPG signal portfolio: R-peak detection, AAMI arrhythmia classifica
 
 ## Biomedical Engineering & Physiological Signal Processing
 
-These projects apply reproducible signal processing and ML evaluation to biomedical data, with
-patient-independent validation and explicit provenance.
+These projects apply reproducible signal processing and ML evaluation to biomedical data, with patient-independent validation and explicit provenance.
 
 - [ecg-physionet-robustness-benchmark](https://github.com/yazanus94-dot/ecg-physionet-robustness-benchmark) — patient-independent ECG arrhythmia classification with noise robustness and two graded benchmark tasks.
 - [SleepPSG-CI](https://github.com/yazanus94-dot/SleepPSG-CI) — multimodal PSG cognitive-impairment benchmark with authorized-data safeguards.
