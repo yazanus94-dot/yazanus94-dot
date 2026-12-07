@@ -23,11 +23,11 @@ Live AI-agent testing framework that executes and evaluates agents for functiona
 - **Demo / docs:** [live dashboard](https://live-ai-agent-testing-framework.vercel.app) · [repository](https://github.com/yazanus94-dot/live-ai-agent-testing-framework)
 
 ### 2. [agent-eval-benchmarking-framework](https://github.com/yazanus94-dot/agent-eval-benchmarking-framework)
-Autonomous AI-agent evaluation and benchmarking framework (Python package `harness-evals`) covering deterministic and LLM-judged metrics, reliability, RAG, safety, and CI regression gates.
+Portfolio adaptation of Harness AI's [`harness/harness-evals`](https://github.com/harness/harness-evals) AI evaluation framework (Python package `harness-evals`). The upstream project provides the evaluation engine, metric interfaces, and core data model; this repository adds deterministic QA benchmark fixtures, tests, documentation, and provenance improvements.
 - **Stack:** Python, pytest, Poetry, LLM-judge providers, Langfuse/OTLP, GitHub Actions
 - **Status:** active; benchmark suite in PR #1 and provenance/metadata in PR #2 (both open, not merged; PR #2 builds on PR #1's branch)
-- **Evidence:** CI green on Python 3.10 / 3.11 / 3.12; PR #1 reports 4,485 passed / 4 skipped
-- **Docs:** [repository README](https://github.com/yazanus94-dot/agent-eval-benchmarking-framework#readme) · [PR #2 provenance](https://github.com/yazanus94-dot/agent-eval-benchmarking-framework/pull/2)
+- **Evidence:** CI green on Python 3.10 / 3.11 / 3.12; PR #1 CI reports **4,365 passed / 4 skipped** (run `47522205534`)
+- **Provenance:** [UPSTREAM.md (PR #2 branch)](https://github.com/yazanus94-dot/agent-eval-benchmarking-framework/blob/chore/professional-portfolio-improvements/UPSTREAM.md) · [upstream `harness/harness-evals`](https://github.com/harness/harness-evals) · [repository README](https://github.com/yazanus94-dot/agent-eval-benchmarking-framework#readme)
 
 ### 3. [QA-Software-Testing-Projects](https://github.com/yazanus94-dot/QA-Software-Testing-Projects)
 Five QA disciplines in one portfolio: Playwright E2E (POM, accessibility, visual), Postman/Newman + API-to-DB integrity, Appium Android on emulator, k6 + pytest SLO budget gates, and AI/LLM quality & safety.
@@ -63,24 +63,33 @@ Synthetic ECG/PPG signal portfolio: R-peak detection, AAMI arrhythmia classifica
 - [AI-Testing-QA](https://github.com/yazanus94-dot/AI-Testing-QA) — LLM output validation, dataset/annotation QC, RLHF evaluation, RAG groundedness & citation QA, and prompt robustness/regression QA with reports, tests, and CI.
 - [LLM_Data-Annotation_Projects](https://github.com/yazanus94-dot/LLM_Data-Annotation_Projects) — LLM output test harness with auto-filed defect reports, annotation-quality audit toolkit, and RLHF error analysis taxonomy.
 - [RLHF-Preference-Data-QA](https://github.com/yazanus94-dot/RLHF-Preference-Data-QA) — LLM response evaluation harness and RLHF preference-data auditor (position/verbosity bias, per-annotator agreement).
+- [mcp-tool-security-reliability-framework](https://github.com/yazanus94-dot/mcp-tool-security-reliability-framework) — MCP tool-calling security and reliability testing framework adapted from Cisco AI Defense's [`mcp-scanner`](https://github.com/cisco-ai-defense/mcp-scanner). It audits MCP servers, tools, prompts, and resources for prompt injection, tool poisoning, and unsafe behavior. Portfolio additions include reliability checks, FastAPI/Vercel demo packaging, and documentation; the upstream scanning engines remain Cisco AI Defense work.
 - [deepeval-llm-evaluation-portfolio](https://github.com/yazanus94-dot/deepeval-llm-evaluation-portfolio) — original LLM evaluation and RAG testing portfolio built on DeepEval.
 
 ## Mobile Test Automation
 
-- [MobileAutomationFramework](https://github.com/yazanus94-dot/MobileAutomationFramework) — Appium-based mobile test automation framework in Python with pytest, Page Object Model, HTML/Allure reporting, failure screenshots, data-driven Excel inputs, and Jenkins integration.
-- [mobilewright](https://github.com/yazanus94-dot/mobilewright) — mobile automation and testing framework for iOS and Android, inspired by Playwright, with CLI, MCP, and cloud device-provider support.
+- [MobileAutomationFramework](https://github.com/yazanus94-dot/MobileAutomationFramework) — Appium-based mobile test automation framework in Python with pytest, Page Object Model, HTML/Allure reporting, failure screenshots, data-driven Excel inputs, and Jenkins integration. Fork of [rfnshare/MobileAutomationFramework](https://github.com/rfnshare/MobileAutomationFramework).
+- [mobilewright](https://github.com/yazanus94-dot/mobilewright) — mobile automation and testing framework for iOS and Android, inspired by Playwright, with CLI, MCP, and cloud device-provider support. Fork of [mobile-next/mobilewright](https://github.com/mobile-next/mobilewright).
 
 ## Performance & Load Testing
 
 - [dummyjson-jmeter-performance-portfolio](https://github.com/yazanus94-dot/dummyjson-jmeter-performance-portfolio) — Apache JMeter API performance portfolio for the public DummyJSON API with assertions, JTL results, and a generated HTML dashboard.
-- [performance-testing-k6](https://github.com/yazanus94-dot/performance-testing-k6) — k6 performance testing covering load, stress, spike, and soak scenarios with custom metrics and thresholds.
+- [performance-testing-k6](https://github.com/yazanus94-dot/performance-testing-k6) — k6 performance testing covering load, stress, spike, and soak scenarios with custom metrics and thresholds. Fork of [David101111101/performance-testing-k6](https://github.com/David101111101/performance-testing-k6).
 - [agentic-perf-k6](https://github.com/yazanus94-dot/agentic-perf-k6) — agentic k6 + TypeScript performance testing for Grafana QuickPizza with GitHub Actions.
 
 ## Agentic QA & Upstream Forks
 
 - **[agentic-qa-platform](https://github.com/yazanus94-dot/agentic-qa-platform)** — Jira-to-Playwright test generation using Gemini, LangGraph, Pydantic, human approval gates, and pytest. **Fork of [nirmalprojects1988/agentic-qa-platform](https://github.com/nirmalprojects1988/agentic-qa-platform)** with original author attribution preserved.
 - **[deepeval](https://github.com/yazanus94-dot/deepeval)** — **Fork of [confident-ai/deepeval](https://github.com/confident-ai/deepeval)**, the LLM evaluation framework; upstream attribution preserved and not presented as original work.
-- **[rag-benchmarking](https://github.com/yazanus94-dot/rag-benchmarking)** — framework-agnostic RAG/agentic-AI evaluation harness (faithfulness, agentic metrics, EU AI Act Article 15 accuracy evidence); upstream attribution preserved.
+- **[rag-benchmarking](https://github.com/yazanus94-dot/rag-benchmarking)** — framework-agnostic RAG/agentic-AI evaluation harness (faithfulness, agentic metrics, EU AI Act Article 15 accuracy evidence). Fork of [aiexponent/rag-benchmarking](https://github.com/aiexponent/rag-benchmarking); upstream attribution preserved.
+
+## Technical Skills
+
+- **QA automation and testing:** pytest, Playwright, Selenium, Appium, Cypress, TestNG, Page Object Model, Allure, GitHub Actions
+- **API and web testing:** FastAPI, Requests, Postman/Newman, contract testing, JWT authentication, SQLite, Playwright
+- **Mobile and performance testing:** Appium, k6, Apache JMeter, mobilewright
+- **AI agent and LLM evaluation:** LLM-as-judge metrics, deterministic benchmark fixtures, prompt-injection and safety checks, RAG evaluation, Langfuse/OTLP, Promptfoo
+- **Programming and development tools:** Python, NumPy/SciPy, scikit-learn, Pandas, TypeScript/JavaScript, Java, SQL, Git, GitHub Actions, Docker, Poetry
 
 ## Biomedical Engineering & Physiological Signal Processing
 
