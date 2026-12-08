@@ -14,7 +14,7 @@ I build reproducible biomedical signal-processing benchmarks and deterministic e
 
 Deterministic synthetic ECG/PPG generation, baseline removal, band-pass/notch filtering, Pan-Tompkins-style ECG detection, PPG peak detection, heart-rate estimation, and signal-quality flags.
 
-- **Verified:** 30 tests pass; evaluator passes all thresholds.
+- **Verified:** 314 tests pass, 1 skipped; evaluator passes all thresholds.
 - **Measured:** across 5 seeds per condition and SNR 20/10/0 dB, HR MAE 0.061-0.718 bpm and beat F1 0.9546-1.0000.
 - **Clinical data:** a separate real BIDMC PPG/Respiratory experiment covers 3 records (`bidmc01`-`bidmc03`); raw data is never committed and no clinical claim is made.
 
